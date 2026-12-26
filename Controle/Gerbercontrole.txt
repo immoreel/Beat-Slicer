@@ -1,0 +1,7 @@
+KiCad XML 163 unique terminals
+Edge.Cuts 66 x 100 mm + 15.6 x 17.4 mm opening, both closed
+169 plated pads including 4 slots plus 4 vias, all drill centres match
+F: 173 X2 flashes, 169 soldermask openings and all drill positions agree
+B: 173 X2 flashes, 169 soldermask openings and all drill positions agree
+Physical copper raster 20 um/pixel, connected through PTH centres before drilling: 14878 pad pairs verified; 0 opens, 0 shorts.
+Independent check of exported data. No test of finished boards, fabrication tolerances or audio stability.

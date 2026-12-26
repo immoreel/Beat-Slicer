@@ -1,0 +1,47 @@
+﻿Ref;Waarde;Uitvoering;Zijde;X mm;Y mm;Graden;KiCad-footprint
+C1;4n7;Keramisch • 50 V • 5 mm;Voor;49,2;40,1;180;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C2;4n7;Keramisch • 50 V • 5 mm;Voor;56,3;40,1;0;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C3;10u 25V;Radiale elco • Ø 5 • 2,5 mm;Achter;12,65;40,5;0;Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+C4;100n 50V;Keramisch • 50 V • 5 mm;Voor;21,4;47,65;0;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C5;10u 16V;Radiale elco • Ø 5 • 2,5 mm;Achter;32;40;0;Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+C6;100n;Keramisch • 50 V • 5 mm;Voor;27,1;34,95;180;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C7;100n;Keramisch • 50 V • 5 mm;Voor;31,5;30,5;0;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C8;100n;Keramisch • 50 V • 5 mm;Voor;8,4;39,8;180;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C9;100n;Keramisch • 50 V • 5 mm;Voor;24,8;86,9;-90;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C10;100n;Keramisch • 50 V • 5 mm;Voor;28,1;69,8;180;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C11;1n;Keramisch • 50 V • 5 mm;Voor;34,65;81,4;90;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+C12;4n7;Keramisch • 50 V • 5 mm;Voor;49,9;68,2;-90;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm
+D1;BAT85S;DO-35 • 7,62 mm;Voor;11,3;75,2;180;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D2;BAT85S;DO-35 • 7,62 mm;Voor;38,9;75,2;0;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D3;BAT85S;DO-35 • 7,62 mm;Voor;3,68;71,8;0;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D4;BAT85S;DO-35 • 7,62 mm;Voor;46,52;71,8;180;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+D5;1N4001;DO-41 • 10,16 mm;Voor;17,2;45,1;180;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal
+ENC1;EC11E;RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm;Voor;50,224;36,393;90;Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+J1;GATE IN;Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles;Voor;9,6;85,855;0;Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+J2;CV IN;Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles;Voor;33;85,855;0;Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+J3;OLED 3V3;PinHeader_1x04_P2.54mm_Vertical;Voor;29;26;90;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J4;EURORACK 10;IDC-Header_2x05_P2.54mm_Vertical;Achter;5,5;62;0;Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+J5;OUT;Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles;Voor;56,4;85,855;0;Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+J6;LINE L;PinHeader_1x02_P2.54mm_Vertical;Achter;60;49;0;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+JSW2;DPDT ON-ON-ON;PinHeader_1x03_P2.54mm_Vertical;Voor;33,1;56,114;0;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+R1;100k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;2,4;82,4;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R2;39k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;12,56;78,65;180;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R3;100k 1%;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;47,9;82,4;180;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R4;39k 1%;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;37,74;78,65;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R5;1M;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;16,65;72,25;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R6;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;47,3;64,5;180;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R7;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;33,1;48,5;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R8;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;33,1;52;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R9;51k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;17,1;86,9;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R10;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;20,9;86,9;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R11;1k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;32,5;68,2;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R12;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;42,3;24,5;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R13;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;63,1;24,5;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R17;1k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;56,6;54;-90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R18;10k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;32,6;44,8;0;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+R19;1k;Metaalfilm DIN 0207 • ¼ W • 1% • 10,16 mm;Voor;22,3;31,9;90;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+RV1;B10k RK09K;Potentiometer_Alps_RK09K_Single_Vertical;Voor;10,7;36,393;90;Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical
+SW1;RANDOM;SW_PUSH_6mm;Voor;41,45;55,84;0;Button_Switch_THT:SW_PUSH_6mm
+U1;Teensy 4.1 + Audio D/D2;2 × 24 contacten • steek 2,54 mm + gestapeld shield;Achter;33;10,8;0;BS5:Teensy41_Stack
+U2;OKI-78SR-5/1.5-W36-C;Converter_DCDC_Murata_OKI-78SR_Vertical;Achter;22;40;0;Converter_DCDC:Converter_DCDC_Murata_OKI-78SR_Vertical
+U3;MCP6002-I/P;PDIP-8 met voet • 7,62 mm;Voor;20,5;73,75;0;Package_DIP:DIP-8_W7.62mm_Socket

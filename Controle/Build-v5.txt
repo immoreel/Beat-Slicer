@@ -1,0 +1,12 @@
+user/libraries/U8g2/src/clib/mui.c:591:16: warning: 'mui_task_read_nth_selectable_field' defined but not used [-Wunused-function]
+  591 | static uint8_t mui_task_read_nth_selectable_field(mui_t *ui)
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+user/libraries/U8g2/src/clib/mui_u8g2.c: In function 'mui_u8g2_s8_vmm_draw_wm_pf':
+user/libraries/U8g2/src/clib/mui_u8g2.c:1256:9: warning: unused variable 's' [-Wunused-variable]
+ 1256 |   char *s = buf;
+      |         ^
+Memory Usage on Teensy 4.1:
+  FLASH: code:104440, data:12808, headers:8700   free for files:8000516
+   RAM1: variables:117184, code:101016, padding:30056   free for local variables:276032
+   RAM2: variables:410304  free for malloc/new:113984
+

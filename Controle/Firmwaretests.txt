@@ -1,0 +1,8 @@
+2560 trim combinations, contiguous slice boundaries OK
+POT, CV (0 V included), random: all 16 slices OK
+One Shot, Gated, Loop, fades, split RAM OK
+POT: 17418 trigger pairs, PCM slices 1 + 16, timing 3100 us OK
+Random: 17418 trigger pairs, PCM slices 1 + 16, timing 3100 us OK
+CV: 17418 trigger pairs, PCM slices 1 + 16, timing 3300 us OK
+FIFO ordering and overflow OK
+EEPROM recovery, sample ID, source persistence and checksum OK

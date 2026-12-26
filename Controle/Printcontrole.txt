@@ -1,0 +1,5 @@
+Net differences set()
+Vergelijking met v5 timing geslaagd. Na uitsplitsing van de twee dubbele diodes zijn alle 163 aansluitingen gelijk.
+Paneel, aansluitingen en Teensy-positie ongewijzigd. 46 footprints, 169 through-hole-pads, 0 SMD-pads.
+De firmwarebronnen, test.cpp en beide paneelbestanden komen byte voor byte overeen met de eerdere Teensy 4.1-build. Het hex-bestand is uit die build overgenomen.
+KiCad 10.0.0 • ERC en DRC uitgevoerd, beide zonder meldingen onder de in de rapporten genoemde instellingen. Massavlakken opnieuw gevuld en schemavergelijking ingeschakeld. Geen fysieke test.

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "BS5")(type "KiCad")(uri "${KIPRJMOD}/BS5.pretty")(options "")(descr "Beat Slicer")))
